@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Time™ — It's not tea time. It's My Time™</title>
+<meta name="description" content="My Time™ — specialty coffee, 12 oz whole bean, $22 per bag. My Time™ Original roasted by Liberty Beans. A Lattice Catering brand. Phone down, cup up.">
+<meta property="og:title" content="My Time™ — It's not tea time. It's My Time™">
+<meta property="og:description" content="Specialty coffee — 12 oz whole bean · $22 per bag. Roasted by Liberty Beans. A Lattice Catering brand.">
+<meta property="og:image" content="https://aydea0260.github.io/my-time-coffee/assets/img/pouch.webp">
+<meta property="og:url" content="https://aydea0260.github.io/my-time-coffee/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/monogram.webp">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"My Time™",
+ "slogan":"It's not tea time. It's My Time™","url":"https://aydea0260.github.io/my-time-coffee/",
+ "parentOrganization":{"@type":"Organization","name":"Lattice Catering"},
+ "sameAs":["https://my-time-coffee.jarvys.chatgpt.site/","https://sites.google.com/view/mytimecoffee/home"]}
+</script>
+<style>
+  :root{
+    --black:#080808; --ivory:#F2E9DA; --charcoal:#282828; --gold:#C9A56A;
+    --ink-soft:rgba(242,233,218,.72); --line:rgba(201,165,106,.28);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{background:var(--black);color:var(--ivory);font-family:'Inter',system-ui,sans-serif;line-height:1.65}
+  h1,h2,h3{font-family:'Cormorant Garamond',serif;font-weight:600;letter-spacing:.01em}
+  .wrap{max-width:880px;margin:0 auto;padding:0 24px}
+  .diamond{color:var(--gold);font-size:.8em;vertical-align:middle}
+  .kicker{color:var(--gold);text-transform:uppercase;letter-spacing:.32em;font-size:12px;font-weight:600}
+  section{padding:88px 0}
+  .rule{width:64px;height:1px;background:var(--gold);margin:26px auto;opacity:.8}
+  /* HERO */
+  .hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:72px 24px;
+    background:radial-gradient(ellipse at 50% 30%, #1a1712 0%, var(--black) 62%)}
+  .hero img.monogram{width:132px;height:auto;filter:drop-shadow(0 0 22px rgba(201,165,106,.25))}
+  .hero h1{font-size:clamp(52px,9vw,92px);letter-spacing:.14em;margin-top:34px}
+  .hero .tagline{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:clamp(24px,4vw,36px);color:var(--gold);margin-top:10px}
+  .hero .sub{margin-top:26px;font-size:17px;color:var(--ivory)}
+  .hero .body{margin-top:22px;max-width:620px;color:var(--ink-soft);font-size:16px}
+  .hero img.pouch{margin-top:52px;width:min(420px,84vw);height:auto;border:1px solid var(--line);
+    box-shadow:0 30px 80px rgba(0,0,0,.75)}
+  /* GENERIC SECTIONS */
+  .sec-head{text-align:center;margin-bottom:44px}
+  .sec-head h2{font-size:clamp(32px,5vw,46px);margin-top:14px}
+  .sec-body{max-width:680px;margin:0 auto;color:var(--ink-soft);font-size:16.5px}
+  .sec-body p + p{margin-top:18px}
+  .sec-body .lead{font-family:'Cormorant Garamond',serif;font-size:26px;color:var(--ivory);text-align:center}
+  .alt{background:#0d0c0a;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  /* BLEND */
+  .blend{max-width:680px;margin:34px auto 0;border:1px solid var(--line);background:var(--charcoal);padding:34px 38px}
+  .blend li{list-style:none;padding:12px 0;border-bottom:1px solid rgba(242,233,218,.09);color:var(--ivory);font-size:16px}
+  .blend li:last-child{border-bottom:none}
+  .blend b{color:var(--gold);font-weight:600}
+  /* ORDER */
+  .order-box{max-width:680px;margin:0 auto;text-align:center;border:1px solid var(--gold);padding:44px 40px;background:rgba(201,165,106,.05)}
+  .order-box .price{font-family:'Cormorant Garamond',serif;font-size:34px;color:var(--ivory)}
+  .order-box p{color:var(--ink-soft);margin-top:16px;font-size:16px}
+  /* PILLARS */
+  .pillars{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1px;background:var(--line);
+    border:1px solid var(--line);max-width:880px;margin:0 auto}
+  .pillar{background:var(--black);padding:34px 26px}
+  .pillar h3{color:var(--gold);font-size:23px;margin-bottom:10px}
+  .pillar p{color:var(--ink-soft);font-size:14.5px}
+  /* FAQ */
+  .faq{max-width:680px;margin:0 auto}
+  .faq .q{padding:26px 0;border-bottom:1px solid rgba(242,233,218,.1)}
+  .faq .q:last-child{border-bottom:none}
+  .faq h3{font-size:22px;color:var(--ivory);margin-bottom:8px}
+  .faq p{color:var(--ink-soft);font-size:15.5px}
+  /* CONSTELLATION */
+  .constellation{text-align:center}
+  .constellation .doors{margin-top:30px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-block;padding:14px 30px;border:1px solid var(--gold);color:var(--gold);text-decoration:none;
+    font-size:13px;letter-spacing:.22em;text-transform:uppercase;font-weight:600;transition:all .25s}
+  .btn:hover{background:var(--gold);color:var(--black)}
+  .btn.pending{border-color:rgba(242,233,218,.3);color:var(--ink-soft);pointer-events:none}
+  .seal{width:92px;height:auto;margin:0 auto 8px;display:block;opacity:.95}
+  /* FOOTER */
+  footer{border-top:1px solid var(--line);padding:52px 24px;text-align:center;color:var(--ink-soft);font-size:14px}
+  footer .fbrand{font-family:'Cormorant Garamond',serif;font-size:22px;color:var(--ivory)}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<header class="hero">
+  <img class="monogram" src="assets/img/monogram.webp" alt="My Time™ — MT monogram">
+  <h1>MY TIME™</h1>
+  <p class="tagline">It's not tea time. It's My Time™</p>
+  <div class="rule"></div>
+  <p class="sub">Specialty coffee — 12 oz whole bean · $22 per bag.</p>
+  <p class="body">My Time doesn't sell coffee. It sells a moment: control, pause, elegance, intention — a personal reward you can feel before you even open the bag. My Time™ is a direct brand of Lattice Catering.</p>
+  <img class="pouch" src="assets/img/pouch.webp" alt="My Time™ Original — matte black pouch with gold letters">
+</header>
+
+<!-- THE RITUAL -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker"><span class="diamond">◆</span> The Ritual <span class="diamond">◆</span></p>
+      <h2>Phone down, cup up.</h2>
+    </div>
+    <div class="sec-body">
+      <p>The ritual is the product: put the phone face-down, pour slowly, and let one cup mark the exact moment the day becomes yours. Freshness as religion, origin and roast date on every bag, education without snobbery — the house standard, in every roast.</p>
+    </div>
+  </div>
+</section>
+
+<!-- THE COFFEE -->
+<section class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker"><span class="diamond">◆</span> The Coffee <span class="diamond">◆</span></p>
+      <h2>My Time™ Original</h2>
+    </div>
+    <div class="sec-body">
+      <p class="lead">The final blend, approved at the cupping table and now roasting:</p>
+    </div>
+    <ul class="blend">
+      <li><b>60%</b> Colombia Huila, washed — milk chocolate, caramel, a medium body</li>
+      <li><b>25%</b> Brazil Cerrado, natural — nut, sweetness, roundness</li>
+      <li><b>15%</b> Ethiopia Yirgacheffe, washed — floral brightness, orange peel on top</li>
+    </ul>
+    <div class="sec-body" style="margin-top:30px">
+      <p>Medium roast. The cup: milk chocolate, caramel and orange, with a sweet finish.</p>
+      <p>12 oz (340 g) whole bean in a matte black pouch with a degassing valve, black label with gold letters.</p>
+      <p>Roasted for My Time™ by Liberty Beans (Charleston) and shipped fresh — $22 per bag.</p>
+    </div>
+  </div>
+</section>
+
+<!-- HOW TO ORDER -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker"><span class="diamond">◆</span> How to Order <span class="diamond">◆</span></p>
+      <h2>Your moment is one message away</h2>
+    </div>
+    <div class="order-box">
+      <p class="price">My Time™ Original — $22 per 12 oz bag.</p>
+      <p>Order through our Facebook page: search "My Time Coffee" on Facebook and message the page — we take it from there.</p>
+      <p>Shop: Pending — our online store is on its way; until it opens, the Facebook page is the door.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOUR PILLARS -->
+<section class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker"><span class="diamond">◆</span> Four Pillars <span class="diamond">◆</span></p>
+      <h2>What My Time™ stands on</h2>
+    </div>
+    <div class="pillars">
+      <div class="pillar"><h3>Product</h3><p>One pouch, presented like a bottle of wine: matte black, gold foil, nothing wasted.</p></div>
+      <div class="pillar"><h3>Ritual</h3><p>Phone down, cup up; the pause is the point.</p></div>
+      <div class="pillar"><h3>Detail</h3><p>The diamond micro-mark, the foil catching light, the roast date on the bag.</p></div>
+      <div class="pillar"><h3>Statement</h3><p>It's not tea time. It's My Time™</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker"><span class="diamond">◆</span> About <span class="diamond">◆</span></p>
+      <h2>The geometry of time</h2>
+    </div>
+    <div class="sec-body">
+      <p>My Time™ is a specialty coffee brand built around a single idea: the geometry of time. Time, ritual, structure, precision — an architectural brand for a daily ceremony. Designed in a black-and-gold system around the MT monogram and its diamond, "the exact moment," My Time™ is a direct brand of Lattice Catering, roasted by Liberty Beans for the U.S. market: radically transparent about origin and roast date, obsessive about consistency, and priced with pride.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker"><span class="diamond">◆</span> FAQ <span class="diamond">◆</span></p>
+      <h2>Questions, answered</h2>
+    </div>
+    <div class="faq">
+      <div class="q"><h3>Can I buy My Time™ coffee today?</h3><p>Yes. My Time™ Original is available now at $22 per 12 oz bag. Order through our Facebook page ("My Time Coffee") — message the page and we will take care of you.</p></div>
+      <div class="q"><h3>What is the coffee?</h3><p>A 12 oz specialty blend: 60% Colombia Huila (washed), 25% Brazil Cerrado (natural) and 15% Ethiopia Yirgacheffe (washed), medium roast — milk chocolate, caramel and orange. Roasted by Liberty Beans.</p></div>
+      <div class="q"><h3>Who roasts it?</h3><p>Liberty Beans, our roasting partner in Charleston. They roast and ship for My Time™, so the bag that reaches you is fresh.</p></div>
+      <div class="q"><h3>Wholesale or cafés?</h3><p>Wholesale conversations are open to retailers who share the standard. Reach us through the Facebook page and mention wholesale.</p></div>
+      <div class="q"><h3>Why "My Time"?</h3><p>Because it is not tea time. It is the moment you take back: phone down, cup up.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONSTELLATION -->
+<section class="constellation">
+  <div class="wrap">
+    <img class="seal" src="assets/img/seal.webp" alt="My Time™ seal">
+    <div class="sec-head" style="margin-bottom:0">
+      <p class="kicker"><span class="diamond">◆</span> Constellation <span class="diamond">◆</span></p>
+      <h2>Find My Time™ everywhere</h2>
+    </div>
+    <p style="color:var(--ink-soft);margin-top:14px">My Time™ also lives on ChatGPT Sites and Google Sites — same brand, more doors.</p>
+    <div class="doors">
+      <a class="btn" href="https://my-time-coffee.jarvys.chatgpt.site/" target="_blank" rel="noopener">ChatGPT Site</a>
+      <a class="btn" href="https://sites.google.com/view/mytimecoffee/home" target="_blank" rel="noopener">Google Site</a>
+      <span class="btn pending">Store: Pending</span>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p class="fbrand">My Time™ — It's not tea time. It's My Time™</p>
+  <p style="margin-top:10px">A Lattice Catering brand · Phone down, cup up.</p>
+</footer>
+
+</body>
+</html>
